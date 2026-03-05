@@ -1,0 +1,326 @@
+{
+  "questions": {
+    "Matematika": [
+      {
+        "question": "x^2 - 16 = 0 ning ildizlarini toping.",
+        "options": [
+          "x = 4",
+          "x = -4",
+          "x = 4 va x = -4",
+          "Ildizi yo'q"
+        ],
+        "answer": "C"
+      },
+      {
+        "question": "(x-2)(x+2) ifodaning yoyilmasini toping.",
+        "options": [
+          "x^2 - 4",
+          "x^2 + 4",
+          "x^2 - 2x",
+          "x^2 + 2x - 4"
+        ],
+        "answer": "A"
+      },
+      {
+        "question": "Uchburchakning ikkita burchagi 40° va 60° ga teng. Uchinchi burchagini toping.",
+        "options": [
+          "70°",
+          "80°",
+          "90°",
+          "100°"
+        ],
+        "answer": "B"
+      },
+      {
+        "question": "√64 qiymatini toping.",
+        "options": [
+          "6",
+          "7",
+          "8",
+          "9"
+        ],
+        "answer": "C"
+      },
+      {
+        "question": "To'g'ri to'rtburchakning tomonlari 5 sm va 8 sm. Yuzini toping.",
+        "options": [
+          "40 sm²",
+          "13 sm²",
+          "26 sm²",
+          "64 sm²"
+        ],
+        "answer": "A"
+      },
+      {
+        "question": "2+5=",
+        "options": [
+          "6",
+          "5",
+          "4",
+          "7"
+        ],
+        "answer": "D"
+      }
+    ],
+    "Fizika": [
+      {
+        "question": "Issiqlik miqdori qaysi harf bilan belgilanadi?",
+        "options": [
+          "I",
+          "U",
+          "Q",
+          "P"
+        ],
+        "answer": "C"
+      },
+      {
+        "question": "Tok kuchi o'lchov birligi nima?",
+        "options": [
+          "Volt",
+          "Amper",
+          "Om",
+          "Vatt"
+        ],
+        "answer": "B"
+      },
+      {
+        "question": "Zaryadli zarrachalarning tartibli harakati nima deyiladi?",
+        "options": [
+          "Elektr maydon",
+          "Elektr toki",
+          "Kuchlanish",
+          "Qarshilik"
+        ],
+        "answer": "B"
+      },
+      {
+        "question": "Qarshilik qanday asbob yordamida o'lchanadi?",
+        "options": [
+          "Ampermetr",
+          "Voltmetr",
+          "Ommetr",
+          "Dinamometr"
+        ],
+        "answer": "C"
+      },
+      {
+        "question": "Qaynash jarayoni temperaturasi...",
+        "options": [
+          "Doimiy ortib boradi",
+          "O'zgarmas saqlanadi",
+          "Pasayib boradi",
+          "Havo bosimiga bog'liq emas"
+        ],
+        "answer": "B"
+      }
+    ],
+    "Kimyo": [
+      {
+        "question": "Kislorodning tartib raqami nechiga teng?",
+        "options": [
+          "6",
+          "7",
+          "8",
+          "9"
+        ],
+        "answer": "C"
+      },
+      {
+        "question": "Sulfat kislotaning kimyoviy formulasi qaysi?",
+        "options": [
+          "HCl",
+          "H2SO4",
+          "HNO3",
+          "H3PO4"
+        ],
+        "answer": "B"
+      },
+      {
+        "question": "Qaysi modda asos hisoblanadi?",
+        "options": [
+          "NaCl",
+          "H2O",
+          "NaOH",
+          "CO2"
+        ],
+        "answer": "C"
+      },
+      {
+        "question": "Elementning nisbiy atom massasi Ar qaysi element atomining 1/12 qismiga nisbatan olinadi?",
+        "options": [
+          "Vodorod",
+          "Uglerod",
+          "Kislorod",
+          "Azot"
+        ],
+        "answer": "B"
+      },
+      {
+        "question": "Kalsiy karbonat qizdirilsa qanday moddalar hosil bo'ladi?",
+        "options": [
+          "CaO va CO2",
+          "Ca va O2",
+          "Ca(OH)2 va CO2",
+          "Parchalanmaydi"
+        ],
+        "answer": "A"
+      }
+    ],
+    "Biologiya": [
+      {
+        "question": "Odam organizmida qon qayerda kislorod bilan to'yinadi?",
+        "options": [
+          "Yurakda",
+          "O'pkada",
+          "Jigarda",
+          "Buyrakda"
+        ],
+        "answer": "B"
+      },
+      {
+        "question": "To'qimalar qanday tuzilmalardan tashkil topadi?",
+        "options": [
+          "A'zolardan",
+          "Xromosomalardan",
+          "Hujayralardan",
+          "Organoidlardan"
+        ],
+        "answer": "C"
+      },
+      {
+        "question": "Vena qon tomiri orqali qanday qon oqadi?",
+        "options": [
+          "Kislorodga boy",
+          "Karbonat angidridga boy",
+          "Oziq moddaga boy",
+          "Gormonlarga boy"
+        ],
+        "answer": "B"
+      },
+      {
+        "question": "Odam skletida nechta suyak mavjud (oily katta odamda)?",
+        "options": [
+          "300 dan ortiq",
+          "150 atrofida",
+          "206 atrofida",
+          "50 ta"
+        ],
+        "answer": "C"
+      },
+      {
+        "question": "Yurak nechta kameradan iborat?",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": "C"
+      }
+    ],
+    "Tarix": [
+      {
+        "question": "Amir Temur qachon tavallud topgan?",
+        "options": [
+          "1336 yil 9 aprel",
+          "1370 yil 14 aprel",
+          "1346 yil",
+          "1405 yil 18 fevral"
+        ],
+        "answer": "A"
+      },
+      {
+        "question": "Tarixda 'Buyuk Ipak yo'li' qachon shakllangan?",
+        "options": [
+          "Eramizdan avvalgi II ming yillikda",
+          "Eramizdan avvalgi II asrda",
+          "Eramizning V amsrida",
+          "XIV asrda"
+        ],
+        "answer": "B"
+      },
+      {
+        "question": "Babur qaysi davlatga asos solgan?",
+        "options": [
+          "Temuriylar",
+          "Boburiylar (Buyuk Mo'g'ul)",
+          "Xorazmshohlar",
+          "Shayboniylar"
+        ],
+        "answer": "B"
+      },
+      {
+        "question": "Qaysi shahar Amir Temur saltanatining poytaxti bo'lgan?",
+        "options": [
+          "Buxoro",
+          "Toshkent",
+          "Samarqand",
+          "Shahrisabz"
+        ],
+        "answer": "C"
+      },
+      {
+        "question": "To'maris qaysi xalqning dushmanga qarshi ozodlik kurashiga boshchilik qilgan?",
+        "options": [
+          "Saklar (Massagetlar)",
+          "Sog'diylar",
+          "Xorazmiylar",
+          "Baqtriyaliklar"
+        ],
+        "answer": "A"
+      }
+    ],
+    "Ingliz tili": [
+      {
+        "question": "Present Simple zamonida to'g'ri yozilgan gapni toping:",
+        "options": [
+          "He is play football.",
+          "He play football.",
+          "He plays football.",
+          "He played football."
+        ],
+        "answer": "C"
+      },
+      {
+        "question": "Qaysi so'z ot (Noun) hisoblanadi?",
+        "options": [
+          "Beautiful",
+          "Quickly",
+          "Information",
+          "Understand"
+        ],
+        "answer": "C"
+      },
+      {
+        "question": "To'g'ri javobni tanlang: The book is ___ the table.",
+        "options": [
+          "in",
+          "on",
+          "at",
+          "by"
+        ],
+        "answer": "B"
+      },
+      {
+        "question": "'Good' qiyosiy darajasi qanday bo'ladi?",
+        "options": [
+          "Gooder",
+          "More good",
+          "Better",
+          "Best"
+        ],
+        "answer": "C"
+      },
+      {
+        "question": "Past Simple da 'go' fe'li qanday shaklga kiradi?",
+        "options": [
+          "goed",
+          "went",
+          "gone",
+          "going"
+        ],
+        "answer": "B"
+      }
+    ]
+  }
+}
